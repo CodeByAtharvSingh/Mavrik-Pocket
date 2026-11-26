@@ -2,39 +2,9 @@ Hi People!! My name is Atharv and I am from India and the project I am going to 
 
 Thanks for giving me this oppourtunity to think on new things!! -Atharv Singh (15 y/o)
 
-<p align="center">
-  <img src="screenshots/7th.jpg" width="220" alt="Mavrik Pocket front view">
-</p>
-
 <h1 align="center">Mavrik Pocket</h1>
 
 <p align="center">For the Thinkers. The Creators. The Doers.</p>
-
-## Concept
-
-<img src="screenshots/3rd.jpg" width="800" alt="Mavrik Pocket concept">
-
-## Colours
-
-<img src="screenshots/4th.jpg" width="800" alt="Four colours: Graphite, Cloud White, Pistachio and Signal Orange">
-
-## Front, side and back
-
-<img src="screenshots/5th.jpg" width="800" alt="Front, side and back of Mavrik Pocket in Graphite">
-
-## Size on the back of an iPhone
-
-<img src="screenshots/6th.jpg" width="800" alt="Space available on the back of iPhone 17 models">
-
-<img src="screenshots/8th.PNG" width="800" alt="Mavrik Pocket placed on the back of iPhone 17 models">
-
-## Mavrik OS running in Wokwi
-
-ESP32-S3 (16 MB flash, 8 MB RAM) with a 2.8" 240×320 screen.
-
-<img src="screenshots/2nd.png" width="480" alt="Mavrik OS home screen running in Wokwi">
-
-<img src="screenshots/1st.png" width="800" alt="Wokwi editor with the circuit and the To-do screen">
 
 ## Case CAD in Onshape
 
