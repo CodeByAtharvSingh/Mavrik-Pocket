@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Mavrik")(type "KiCad")(uri "${KIPRJMOD}/lib/Mavrik.kicad_sym")(options "")(descr "Mavrik custom symbols"))
+)

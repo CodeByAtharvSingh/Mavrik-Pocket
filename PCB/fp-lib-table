@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Mavrik")(type "KiCad")(uri "${KIPRJMOD}/lib/Mavrik.pretty")(options "")(descr "Mavrik custom footprints"))
+)

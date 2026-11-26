@@ -1,2 +1,4 @@
 .DS_Store
 *.zip
+!PCB/gerbers.zip
+**/.DS_Store
