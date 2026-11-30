@@ -7100,7 +7100,7 @@
       (net 61 "HP_L") (tstamp 7ea29837-6008-437d-b9ea-c3ac8f0d3609))
   )
 
-  (footprint "Package_SO:VSSOP-10_3x3mm_P0.5mm" (layer "B.Cu")
+  (footprint "Mavrik:VSSOP-10_3x3mm_P0.5mm" (layer "B.Cu")
     (tstamp fc35acbf-6284-4297-b546-ec698f1ff83a)
     (at 145 97)
     (descr "VSSOP, 10 Pin (http://www.ti.com/lit/ds/symlink/ads1115.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py")

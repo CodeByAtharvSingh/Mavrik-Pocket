@@ -12,7 +12,7 @@
 		(comment 1 "Draft for review: verify parts flagged in README before ordering")
 	)
 	(lib_symbols
-		(symbol "Audio:MAX98357A"
+		(symbol "Mavrik:MAX98357A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -400,7 +400,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -12.7 90)
 					(length 2.54)
 					(name "PAD"
@@ -1073,7 +1073,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Micro_SD_Card_Det2"
+		(symbol "Mavrik:Micro_SD_Card_Det2"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1595,7 +1595,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+		(symbol "Mavrik:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2892,7 +2892,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
+		(symbol "Mavrik:LED"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3388,7 +3388,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_Haptic:DRV2605LDGS"
+		(symbol "Mavrik:DRV2605LDGS"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3416,7 +3416,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "Package_SO:VSSOP-10_3x3mm_P0.5mm"
+			(property "Footprint" "Mavrik:VSSOP-10_3x3mm_P0.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5711,7 +5711,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:AO3400A"
+		(symbol "Mavrik:AO3400A"
 			(pin_names
 				(hide yes)
 			)
@@ -7130,16 +7130,6 @@
 			(type default)
 		)
 		(uuid "29f2271c-c49a-4f3a-9911-1621c8f1ba38")
-	)
-	(wire
-		(pts
-			(xy 99.06 568.96) (xy 99.06 574.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a076f22-60fd-443e-b12c-f9b9e26591dd")
 	)
 	(wire
 		(pts
@@ -10931,16 +10921,6 @@
 		)
 		(uuid "6f60db23-18e4-463b-89b1-910b00b4ac5d")
 	)
-	(label "VBAT"
-		(at 99.06 574.04 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6f706a2c-9d0d-46bd-8bc1-218a9f00ac77")
-	)
 	(label "GND"
 		(at 71.12 407.67 270)
 		(effects
@@ -13116,7 +13096,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(lib_id "Mavrik:USB_C_Receptacle_USB2.0_16P")
 		(at 43.18 55.88 0)
 		(unit 1)
 		(body_style 1)
@@ -13525,84 +13505,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 99.06 568.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30ac3992-f65d-46c2-b107-09f317b7e257")
-		(property "Reference" "#FLG03"
-			(at 100.06 565.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 100.06 567.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 568.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 568.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 99.06 568.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b07359be-a333-4d03-bd48-a211d330adbf")
-		)
-		(instances
-			(project "mavrik_pocket"
-				(path "/824b19ab-d942-42a5-8296-4ac05f22ed15"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:AO3400A")
+		(lib_id "Mavrik:AO3400A")
 		(at 561.34 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -14305,7 +14208,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "Mavrik:LED")
 		(at 40.64 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -16021,7 +15924,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Audio:MAX98357A")
+		(lib_id "Mavrik:MAX98357A")
 		(at 48.26 353.06 0)
 		(unit 1)
 		(body_style 1)
@@ -18723,7 +18626,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Driver_Haptic:DRV2605LDGS")
+		(lib_id "Mavrik:DRV2605LDGS")
 		(at 449.58 350.52 0)
 		(unit 1)
 		(body_style 1)
@@ -18755,7 +18658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "Mavrik:VSSOP-10_3x3mm_P0.5mm"
 			(at 449.58 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -20278,7 +20181,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Micro_SD_Card_Det2")
+		(lib_id "Mavrik:Micro_SD_Card_Det2")
 		(at 439.42 170.18 0)
 		(unit 1)
 		(body_style 1)
